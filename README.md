@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-jalandhar-resume-template?ref=github)
 
-![NIT Jalandhar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a20-7c5a-705c-a87b-2502dc405215/1796813276409.webp)
+![NIT Jalandhar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a20-7c5a-705c-a87b-2502dc405215/1796813276409.webp)
 
 [Download the sample PDF](nit-jalandhar-resume-template.pdf)
 
